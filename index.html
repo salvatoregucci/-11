@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Авито · Аналитика объявлений</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Авито Аналитика"><span class="brand-mark">а</span><span>avito<span class="brand-muted">/аналитика</span></span></a>
+      <div class="workspace-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+      <nav><a class="nav-link active" href="#overview"><span>▦</span> Обзор</a><a class="nav-link" href="#listings"><span>◫</span> Объявления</a></nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span>Данные хранятся только у вас</span></div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar"><div><div class="eyebrow">ВАШ МАГАЗИН <span class="source-badge" id="sourceBadge">Нет данных</span></div><h1>Аналитика объявлений</h1></div><button class="button button-primary" id="uploadButton"><span>＋</span> Загрузить CSV</button><input id="fileInput" type="file" accept=".csv,text/csv" hidden></header>
+
+      <section class="intro-card"><div><div class="intro-kicker">ОДЕЖДА И АКСЕССУАРЫ</div><h2>Понимайте, что продаётся</h2><p>Загрузите CSV со своими объявлениями Авито — показатели рассчитаются автоматически.</p></div><div class="intro-icon" aria-hidden="true">↗</div></section>
+
+      <div id="notice" class="notice" role="status">Пока нет данных. Загрузите CSV-выгрузку своих объявлений или откройте демонстрацию.</div>
+      <section id="mappingPanel" class="mapping-panel" hidden><div class="mapping-heading"><div><h2>Сопоставьте столбцы</h2><p>Выберите, какие поля из файла соответствуют данным объявления.</p></div><button class="icon-button" id="closeMapping" aria-label="Закрыть">×</button></div><div class="mapping-fields"><label>Название<select id="mapTitle"></select></label><label>Цена<select id="mapPrice"></select></label><label>Категория<select id="mapCategory"></select></label><label>Статус<select id="mapStatus"></select></label></div><button class="button button-primary" id="applyMapping">Импортировать объявления</button></section>
+
+      <section class="metrics-grid" aria-label="Сводные показатели">
+        <article class="metric-card"><div class="metric-label">Всего объявлений <span class="metric-icon">◫</span></div><div class="metric-value" id="totalMetric">—</div><div class="metric-foot">В загруженной выборке</div></article>
+        <article class="metric-card"><div class="metric-label">Средняя цена <span class="metric-icon">₽</span></div><div class="metric-value" id="avgMetric">—</div><div class="metric-foot">По объявлениям с указанной ценой</div></article>
+        <article class="metric-card"><div class="metric-label">Активные <span class="metric-icon green">↗</span></div><div class="metric-value" id="activeMetric">—</div><div class="metric-foot">Статус определён по файлу</div></article>
+        <article class="metric-card"><div class="metric-label">Проданные <span class="metric-icon violet">✓</span></div><div class="metric-value" id="soldMetric">—</div><div class="metric-foot">Только если статус есть в файле</div></article>
+      </section>
+
+      <section class="charts-grid"><article class="panel chart-panel"><div class="panel-heading"><div><h2>Средняя цена по категориям</h2><p>Сравнение категорий в вашей выгрузке</p></div><span class="panel-tag">₽</span></div><div id="categoryChart" class="chart-area"><div class="empty-chart">Загрузите CSV, чтобы увидеть статистику</div></div></article><article class="panel chart-panel"><div class="panel-heading"><div><h2>Статусы объявлений</h2><p>Распределение по данным файла</p></div></div><div id="statusChart" class="status-chart"><div class="empty-chart">Нет данных</div></div></article></section>
+
+      <section class="panel listings-panel" id="listings"><div class="panel-heading listings-heading"><div><h2>Объявления</h2><p id="listingCount">Загрузите CSV со своими объявлениями</p></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию"></label></div><div class="table-wrap"><table><thead><tr><th>Название</th><th>Категория</th><th>Статус</th><th class="align-right">Цена</th></tr></thead><tbody id="listingRows"><tr><td class="table-empty" colspan="4">Здесь появятся ваши объявления</td></tr></tbody></table></div></section>
+      <footer class="footer"><span>Источник данных: загруженный вами файл</span><button id="clearData" class="text-button" hidden>Удалить сохранённые данные</button><button id="demoButton" class="text-button">Открыть демонстрацию</button></footer>
+      <p class="disclaimer">Это личная аналитика загруженной выборки, а не статистика всего рынка Авито. Сайт не подключается к Авито и не собирает данные других продавцов. Демонстрационные данные вымышлены. Файл обрабатывается в браузере и не отправляется на сервер.</p>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

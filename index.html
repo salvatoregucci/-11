@@ -1,42 +1,13 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b12">
-  <title>Avito Trends — Актуальные товары</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050607"><title>Avito Trends — Актуальные товары</title>
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <aside class="sidebar" id="sidebar">
-    <a class="brand" href="#home" data-page="home"><span class="brand-dots"><i></i><i></i><i></i></span><span>Avito Trends</span></a>
-    <nav class="nav" aria-label="Основная навигация">
-      <button class="nav-item active" data-page="home"><span class="nav-icon">▥</span><span>Главная</span></button>
-      <button class="nav-item" data-page="products"><span class="nav-icon">◫</span><span>Товары</span></button>
-      <button class="nav-item" data-page="categories"><span class="nav-icon">▭</span><span>Категории</span></button>
-      <button class="nav-item" data-page="trends"><span class="nav-icon">⌁</span><span>Тренды</span></button>
-      <button class="nav-item" data-page="relevance"><span class="nav-icon">◉</span><span>Актуальность</span></button>
-      <button class="nav-item" data-page="brands"><span class="nav-icon">◇</span><span>Бренды</span></button>
-    </nav>
-    <div class="sidebar-info"><span class="sidebar-spark">✣</span><p>Аналитика<br>для роста продаж<br>на Авито</p></div>
-  </aside>
-
-  <main class="main">
-    <header class="topbar">
-      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
-      <div class="top-title" id="topTitle">Актуальные товары</div>
-      <div class="top-actions">
-        <button class="period-switch" id="periodSwitch" aria-label="Изменить период">30 дней <span>⌄</span></button>
-        <button class="avatar" aria-label="Профиль">♙</button>
-      </div>
-    </header>
-
-    <div id="app"></div>
-  </main>
-
-  <dialog id="productDialog"><button class="dialog-close" id="dialogClose">×</button><div id="dialogContent"></div></dialog>
-  <input id="csvInput" type="file" accept=".csv,text/csv" hidden>
-  <script src="app.js"></script>
-</body>
-</html>
+<canvas id="stars" aria-hidden="true"></canvas>
+<aside class="sidebar" id="sidebar"><a class="brand" href="#home" id="brand"><span class="brand-dots"><i></i><i></i><i></i><i></i></span><span>Avito Trends</span></a><nav class="nav" aria-label="Разделы"><button class="nav-item active" data-page="home"><span>▥</span>Главная</button><button class="nav-item" data-page="products"><span>◫</span>Товары</button><button class="nav-item" data-page="categories"><span>▱</span>Категории</button><button class="nav-item" data-page="trends"><span>⌁</span>Тренды</button><button class="nav-item" data-page="relevance"><span>◉</span>Актуальность</button><button class="nav-item" data-page="brands"><span>◇</span>Бренды</button></nav><div class="sidebar-note"><span>✣</span><p>Аналитика<br>для роста продаж<br>на Авито</p></div></aside>
+<main class="main"><header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button><span class="mobile-title" id="mobileTitle">Актуальные товары</span><div class="top-actions"><button class="period-select" id="periodSelect">30 дней <span>⌄</span></button><button class="profile" aria-label="Профиль">♙</button></div></header><div id="app"></div></main>
+<dialog id="productDialog"><button class="dialog-close" id="dialogClose">×</button><div id="dialogContent"></div></dialog>
+<script src="app.js?v=3"></script>
+</body></html>

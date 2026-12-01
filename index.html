@@ -3,26 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07090d">
+  <meta name="theme-color" content="#020202">
   <title>Avito Trends — Актуальные товары</title>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <canvas id="stars" aria-hidden="true"></canvas>
   <div class="app">
     <aside class="sidebar" id="sidebar">
-      <button class="brand" data-page="home"><span class="brandmark"><i></i><i></i><i></i><i></i></span>Avito Trends</button>
-      <nav aria-label="Главная навигация">
+      <a class="brand" href="#home" data-page="home"><span class="brandmark"><i></i><i></i><i></i><i></i></span>AVITO TRENDS</a>
+      <nav aria-label="Навигация">
         <button class="navlink active" data-page="home"><span class="navicon">▥</span>Главная</button>
-        <button class="navlink" data-page="brands"><span class="navicon">◇</span>Бренды</button>
+        <button class="navlink" data-page="hits"><span class="navicon">✦</span>Хиты продаж</button>
+        <button class="navlink" data-page="categories"><span class="navicon">▤</span>Категории</button>
+        <button class="navlink" data-page="trends"><span class="navicon">⌁</span>Тренды</button>
+        <button class="navlink" data-page="relevance"><span class="navicon">◉</span>Актуальность</button>
       </nav>
-      <div class="sidefoot"><span class="side-spark">✣</span><span>Аналитика<br>для роста продаж<br>на Авито</span></div>
+      <div class="sidefoot"><span class="side-spark">✧</span><span>Аналитика<br>для роста продаж<br>на Авито</span></div>
     </aside>
     <main>
-      <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button><span class="mobile-title" id="mobileTitle">Главная</span><div class="top-actions"><span class="demo-chip">ДЕМО-ДАННЫЕ</span><span class="avatar" aria-label="Профиль">♙</span></div></header>
+      <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button><span class="mobile-title" id="mobileTitle">Главная</span><span class="demo-chip">ДЕМО-ДАННЫЕ</span><span class="avatar">✦</span></header>
       <div id="app"></div>
     </main>
   </div>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
